@@ -1,0 +1,19 @@
+Restaurant Policies:
+
+- Opening hours: Monday to Friday 9 AM to 10 PM, Saturday and Sunday 10 AM to 11 PM.
+- Delivery is available within 5 km radius.
+- Minimum order for delivery is $20.
+- Payment methods: Cash, Credit Card, Online Payment.
+- No refunds on food items once served.
+- Reservations required for parties of 6 or more.
+
+Menu Items:
+
+- Pizza: Margherita $15, Pepperoni $18, Veggie $16.
+- Pasta: Carbonara $12, Pesto $14.
+- Drinks: Coke $3, Water $2.
+
+Special Offers:
+
+- 10% discount on orders over $50.
+- Free delivery on orders over $30.
